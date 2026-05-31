@@ -20,6 +20,16 @@
 
 ## 📦 Instalación
 
+### Opción A: skills.sh (recomendado)
+
+```bash
+npx skills add fedeclavero/geo-seo-pro
+```
+
+Esto instala la skill para **Claude Code + Antigravity + Codex + Gemini CLI + OpenCode** y la hace disponible en todos tus proyectos.
+
+### Opción B: npm
+
 ```bash
 npx geo-seo-pro-install
 ```
