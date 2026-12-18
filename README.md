@@ -21,7 +21,7 @@
 ## 📦 Instalación
 
 ```bash
-npx skills add fedeclavero/geo-seo-pro
+npx skills add erwin-rs/geo-seo-pro
 ```
 
 Instala la skill para **Claude Code + Antigravity + Codex + Gemini CLI + OpenCode** y más.
